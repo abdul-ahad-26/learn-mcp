@@ -2,14 +2,14 @@
 
 ## Tool versions
 
-Checked on 2026-12-08 with `node --version`, `npm --version`, `git --version` and `npx wrangler --version`.
+Checked again on 2026-12-12 with `node --version`, `npm --version` and `git --version`. The Cloudflare CLI was checked by Claude with `npx cf --version`.
 
 | Tool | Version | Status |
 | --- | --- | --- |
-| Node.js | v24.15.0 | Older than 24.22.1: update to the latest Node 24 LTS |
+| Node.js | v26.15.0 | OK (newer than 24.22.1) |
 | npm | 11.15.0 | OK |
 | Git | 2.54.0.windows.1 | OK |
-| Wrangler | Not installed | Expected: each step installs it in its own folder with `npm install` |
+| Cloudflare CLI (cf) | 1.1.0 | OK (run through `npx`; each step installs it with `npm install`) |
 
 ## The seven checks
 
